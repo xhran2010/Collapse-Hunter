@@ -52,7 +52,13 @@ pip install -r requirements.txt
 
 We evaluate on three public multi-behavior recommendation benchmarks under the 5-core setting, leaving out the last 5 behaviors per sequence as candidate targets. We partition user sequences into training, validation, and test sets in a **70%/10%/20%** ratio.
 
-> **Preprocessed Datasets:** *[Download Link TBD — Google Drive / Hugging Face placeholder]*
+> **Preprocessed Datasets:** Download `dataset.tar.gz` (IJCAI, Retail, and KuaiSAR) from [Google Drive](https://drive.google.com/file/d/1Ah-yD7UptlDs2fWx-2FyoArvTxUpdbNy/view?usp=sharing), then extract it into `./data/`:
+>
+> ```bash
+> # Optional: download via gdown (pip install gdown)
+> gdown 1Ah-yD7UptlDs2fWx-2FyoArvTxUpdbNy -O dataset.tar.gz
+> mkdir -p data && tar -xzf dataset.tar.gz -C data/
+> ```
 
 ### Expected Directory Layout
 
