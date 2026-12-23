@@ -1,0 +1,6 @@
+# @package _global_
+
+dataset_name: KuaiSAR
+action_num: 5
+maxlen: 400
+multi_label: true

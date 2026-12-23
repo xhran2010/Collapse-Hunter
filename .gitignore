@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Data & artifacts
+data/
+log/
+outputs/
+wandb/
+ckpt/
+*.pt
+*.pth
+*.pkl
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp

@@ -1,0 +1,11 @@
+# @package _global_
+# Ablation: Linear V (no nonlinear activation on V across any channel)
+
+exp_name: linear_v
+minimal_activation: true
+keep_qk_act: "keep"
+keep_v_act: "freeze"
+v_a2i_channel: false
+v_i2i_channel: false
+v_a2a_channel: false
+v_i2a_channel: false

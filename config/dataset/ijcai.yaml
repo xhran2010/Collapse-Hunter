@@ -1,0 +1,6 @@
+# @package _global_
+
+dataset_name: ijcai
+action_num: 4
+maxlen: 200
+multi_label: false

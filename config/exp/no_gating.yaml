@@ -1,0 +1,12 @@
+# @package _global_
+# Ablation: w/o multiplicative gating term U (dot_u=false)
+
+exp_name: no_gating
+minimal_activation: true
+keep_qk_act: "keep"
+keep_v_act: "auto"
+v_a2i_channel: true
+v_i2i_channel: false
+v_a2a_channel: false
+v_i2a_channel: false
+dot_u: false

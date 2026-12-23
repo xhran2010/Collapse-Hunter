@@ -1,0 +1,64 @@
+defaults:
+  - _self_
+  - dataset: ijcai
+
+exp: []
+
+# Paths & logging
+data_dir: ./data
+save_dir: ./log
+group: default
+exp_name: default
+ckpt_path: null
+wandb: false
+wandb_project: Collapse-Hunter
+
+# Device & reproducibility
+device: cuda:0
+seed: 42
+
+# Optimization
+batch_size: 128
+lr: 0.001
+num_epochs: 999
+patience: 1
+candidate_num: 5
+
+# Backbone architecture (HSTU / SVAN)
+hidden_units: 50
+num_blocks: 6
+num_heads: 1
+dropout_rate: 0.2
+enable_relative_attention_bias: true
+user_embedding_norm: l2_norm
+
+# Sequence formulation
+seq_involve_action: true
+seq_involve_user: false
+use_features: false
+save_internal_emb: false
+
+# Standard HSTU activation controls (active when minimal_activation=false)
+q_linear_activation: true
+k_linear_activation: true
+v_linear_activation: true
+u_linear_activation: true
+user_qkv_linear_activation: true
+item_qkv_linear_activation: true
+action_qkv_linear_activation: true
+coef_linear_activation: true
+ffn_linear_activation: false
+dot_u: true
+pre_dot_u: false
+
+# SVAN (Selective Value Nonlinearity) controls (active when minimal_activation=true)
+minimal_activation: false
+keep_qk_act: "keep"       # "keep" | "freeze"
+keep_v_act: "auto"        # "auto" (use channel flags) | "keep" (all channels) | "freeze" (linear V)
+qk_act_func: "silu"       # "silu" | "relu" | "gelu" | "none"
+v_act_func: "silu"        # "silu" | "relu" | "gelu" | "none"
+attn_func: "silu"         # "silu" | "relu" | "softmax"
+v_a2i_channel: true       # action -> item (collapsed channel, activated in SVAN)
+v_i2i_channel: false      # item -> item
+v_a2a_channel: false      # action -> action
+v_i2a_channel: false      # item -> action

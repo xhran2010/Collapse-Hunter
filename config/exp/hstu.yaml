@@ -1,0 +1,5 @@
+# @package _global_
+# Baseline HSTU (all Q/K/V/U projections activated with SiLU)
+
+exp_name: hstu
+minimal_activation: false

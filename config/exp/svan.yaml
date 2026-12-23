@@ -1,0 +1,12 @@
+# @package _global_
+# Proposed method: Selective VAlue Nonlinearity (SVAN)
+# Activates V only on the collapsed action -> item channel.
+
+exp_name: svan
+minimal_activation: true
+keep_qk_act: "keep"
+keep_v_act: "auto"
+v_a2i_channel: true
+v_i2i_channel: false
+v_a2a_channel: false
+v_i2a_channel: false

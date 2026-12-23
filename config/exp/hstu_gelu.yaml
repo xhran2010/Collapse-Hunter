@@ -1,0 +1,8 @@
+# @package _global_
+# Ablation: HSTU with GELU on V across all channels
+
+exp_name: hstu_gelu
+minimal_activation: true
+keep_qk_act: "keep"
+keep_v_act: "keep"
+v_act_func: "gelu"
